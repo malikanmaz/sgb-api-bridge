@@ -2655,6 +2655,7 @@
 10100kampanya.duckdns.org
 10101001-1111-11.cloud
 1010101-11111.cloud
+101010100101001101001.duckdns.org
 101010101-111222.cloud
 10101010111.cloud
 101010119111333.cloud
@@ -3912,6 +3913,7 @@
 11110210221552580.gleeze.com
 11111-1232132.cloud
 11111-2025.duckdns.org
+11111000000111111.gotdns.ch
 11111010112.cloud
 1111109555.corolain.ru
 11111100111111.xyz
@@ -3925,6 +3927,7 @@
 111111111111111332.webredirect.org
 111111111111rr-wq-ge-e-e-e-eerqewq-eqw-eqweqwsda.sbs
 111111111111uu11.xyz
+111111125.sbs
 11111122222222233333333333.duckdns.org
 1111112541112.bounceme.net
 11111128200049.bounceme.net
@@ -3989,6 +3992,7 @@
 1120831360.corolain.ru
 1121.hopto.org
 1121004159.corolain.ru
+11210101010101101.duckdns.org
 112112112.click
 112121113857-645738101010.online
 112121113857-645738101010.xyz
@@ -4250,6 +4254,7 @@
 12122223366555996.xyz
 12122223366555997.xyz
 121231231313145451.blogspot.com
+12128218821821821821.webredirect.org
 1212tank.activitydmy.icu
 1212trfmde2v.dev
 1212trfmdev.dev
@@ -4505,6 +4510,7 @@
 124-125-1-2-1.online
 124-125-1-2-1.shop
 124-178-157-1-2.online
+1240102412.gotdns.ch
 124123451256789.online
 124124121.sbs
 124124124.duckdns.org
@@ -5119,6 +5125,7 @@
 1414142255599998.xyz
 1414142255599999.xyz
 1414743445.dfgqdsd.ru
+14151251.xyz
 1415252514555280.xyz
 1415252514555282.xyz
 1417275349.goloser.ru
@@ -17647,6 +17654,7 @@
 5kj0og.duckdns.org
 5kl3lduim.duckdns.org
 5klr4kl.duckdns.org
+5klyvox.cyou
 5kn5ekee.duckdns.org
 5kn7rbl.duckdns.org
 5kontravolta.cfd
@@ -19813,6 +19821,10 @@
 7312211422245222224552245591.xyz
 7312211422245222224552245593.xyz
 7312211422245222224552245594.xyz
+7312211422245222224552245595.xyz
+7312211422245222224552245596.xyz
+7312211422245222224552245597.xyz
+7312211422245222224552245598.xyz
 731443309001.online
 731651858.dfgqdsd.ru
 731hahka.duckdns.org
@@ -24371,6 +24383,7 @@ a-101-online-sepette-bugune-ozel-indirim-tr.siparis-online-ozel-tr.site
 a-101-onlineislem.net.tr
 a-101-onlineislemler.com.tr
 a-101-perakende.online
+a-101-perakendemarket.duckdns.org
 a-101-s-nal.cfd
 a-101-sadece-bugune-ozel-extra-indirimleri-tr.ozel-shop.site
 a-101-sadece-bugune-ozel-extra-sepette-indirim-mobil.avantaj-tr.online
@@ -29678,6 +29691,7 @@ acdkx324lkaxdas.sbs
 acdsafwevsd.giize.com
 ace-check.com
 ace.infolanmam.xyz
+aceaonporsa.gleeze.com
 acebwebdanismanlik.com
 acedrink.ddns.net
 aceelectricalsinc.com
@@ -40533,6 +40547,7 @@ akdenizcrtakib.com
 akdenizedutr.wixsite.com
 akdenizegitimkulturvakfi.com
 akdenizgrcek.com
+akdenizli.online
 akdeniztakib.info
 akdeniztakibcilik.com
 akdenizyaniyor12.net
@@ -40699,6 +40714,7 @@ akfdsera.click
 akfdzdsczvbhnj.space
 akfffrstssssqweqwewq1123.xyz
 akfilo2el.com
+akfilorentacar.com
 akfinans.info
 akfinansal.online
 akfinansbasvrular.biz
@@ -45165,6 +45181,7 @@ alisverisbayrami.net
 alisverisbloglari.com
 alisverisbulutu2024.com
 alisveriscebimdep-tt.com
+alisveriscebinde.store
 alisverisceptekapinda.xyz
 alisverisde.com.tr
 alisverisde1numara101.com.tr
@@ -52483,8 +52500,10 @@ aradoneranevuleri.xyz
 araecxemkdx.net
 arafaali.zapto.org
 arafandana.34578567565856.sbs
+arafandana.4234324322.sbs
 arafandana.4531354345.sbs
 arafandana.5765436434456.sbs
+arafandana.64560546456045.sbs
 arafandana.678345367986.sbs
 arafandana.89458645615.sbs
 arafatoles.xyz
@@ -54151,6 +54170,7 @@ asarackirala.com
 asarat.click
 asareholdings.com
 asarnaar.click
+asaruvofafys.world
 asasasbb.hopto.org
 asasasqwqq.xyz
 asasdcfweqvs.net
@@ -54554,6 +54574,7 @@ asdhgz.com
 asdhjasgdjhac.sbs
 asdhjhjdasfhj.net
 asdhjqaw.tk
+asdhmasdh.art
 asdhqqgasdh.net
 asdik-ero.hopto.org
 asdjaasfasfa.cloud
@@ -55399,6 +55420,8 @@ asrew.talk4fun.net
 asrfta.nichesite.org
 asrhd.com
 asri-as-alt-a.myonlineportal.ch
+asrinprojesi.com
+asrinprojesi.org
 asrinprojesibasvuruekrani.org
 asrinprojesibasvuruekrani.vip
 asrinprojesigeldi.com
@@ -55985,6 +56008,7 @@ ates.is-great.org
 atesbocegimmisin.net
 atesbuzcular.rf.gd
 atesbuzonlineee.net
+ateskarakus.com
 ateslerdeyan.click
 ateslmdnydyaner.online
 atesogalsckascksxaxz.net
@@ -58121,6 +58145,7 @@ avisotokocturkiye.com
 avisotolistesi.site
 avisotomobilkiralama.com
 avisotomobilkiralama724.com
+avisotomotivfilo.com
 avisozlesmepolicem.com
 avispaketleme.com
 avisprime.com.tr
@@ -58214,6 +58239,7 @@ avisturkiye.online
 avisturkiye.org
 avisturkiye.website
 avisturkiye.xyz
+avisturkiyekirala.com
 avisturkiyekiralama.online
 avisturkiyem.com
 avisturkiyes.online
@@ -58394,6 +58420,7 @@ avsarackirala.com
 avsarackirala.com.tr
 avsarackirala.net
 avsarackirala.online
+avsarackiralamafilo.com
 avsarackiralamahizmet.com.tr
 avsarackiralamahizmet.xyz
 avsaraclarkirala.xyz
@@ -58410,6 +58437,7 @@ avsbayisi.com
 avscar.kiralamaonlinee.com.tr
 avscar.onlinebireysel.com.tr
 avscarfilo.net
+avscarfilogom.com
 avscarfilom.com
 avscarkiralama.com
 avscarrent.avsonlinee.xyz
@@ -58452,6 +58480,7 @@ avsfilomkirala.com
 avsfilomkiralama.com
 avsfilomkurumsal.net
 avsfilomkurumsal.org
+avsfilonkirala.com
 avsfilonrentcara.com
 avsfilonukirala.com
 avsfilorent.com
@@ -58465,6 +58494,7 @@ avsfilorezervasyon.net
 avsfilosu.com
 avsfiloturkey.net
 avsglobalkiralama.xyz
+avsgroupfilo.com
 avsgrouprentcar.com
 avsguncel.com
 avsguncelkirala.com
@@ -63182,6 +63212,7 @@ basbakanlikgovtr.com
 basbasailaclama.site
 basbrrkmpyprmsyn1454.online
 basbudunyadanmars.tk
+basbugrentacar.com
 basburu.bireysell-basvurumuz-aidat-ucret-iadesi.xyz
 bascataraldum.com
 bascataraldumm.com
@@ -69773,6 +69804,7 @@ begdirect.org
 begec.is-best.net
 begecosystem.top
 begego.top
+begendiginisepetineat.website
 begeni.vip
 begeni.web.tr
 begenihilecim.com
@@ -72588,6 +72620,7 @@ bilgedonusum.click
 bilgekaya.org
 bilgeliginyolu.com
 bilgelikdoluyaslar.com
+bilgenta.online
 bilgevakfi.org
 bilgi-acikdenizdehayat.com
 bilgi-aciksubeonayhizmeti.com
@@ -73240,6 +73273,7 @@ bilyoneri.com
 bilyonerspin.com
 bim-aktuel-urun.com
 bim-aktuel.bounceme.net
+bim-bim-bim.duckdns.org
 bim-ce1lyuklemleriz.net
 bim-cel-tlyukle.net
 bim-celbaglann.com
@@ -81744,6 +81778,7 @@ bizdeonlinekredin.tk
 bizdeseninleglmektnkyf.com
 bizdestekteyiz.com
 bizdetabancasusmaz.net
+bizdetrend.com
 bizdnhizslisiyok.com
 bizdocassist.ru
 bizdomainalmaktan.cyou
@@ -93104,6 +93139,7 @@ bugundenrandevual.com
 bugundesizlerlebiraradayizbuurnlerde.shop
 bugundunya.online
 bugune-ozel-aldin-aldin-firsatlari-tr.online
+bugune-ozel-alisveris-mobil-online-cepte-tr.cepteshop-tr.store
 bugune-ozel-firsat.online
 bugune-ozel-geldi-kapiniza-burada.com.tr
 bugune-ozel-geldi-simdiden-bitmek-uzere.com
@@ -93952,6 +93988,7 @@ buparihediyenoktalari.com
 buparikampanyazamani.com
 bupazarfirsatlarikacmaz.cfd
 bupazarfirsatlarikacmaz.sbs
+bupegu.space
 buphkahapsa.net
 bupjdpkedd.duckdns.org
 bupjhvhqodqdwot.ru
@@ -96855,6 +96892,7 @@ c16z68ui.duckdns.org
 c1790842.ferozo.com
 c18-caixabank.ddns.net
 c19ca74b.dsfiurb-u.shop
+c1a2.top
 c1altyuz.com
 c1b1jfi2pdi8w1f.net
 c1b7zoaj.duckdns.org
@@ -99960,41 +99998,3 @@ catalogs-amounts-functions-chicago.trycloudflare.com
 catalogs.dailydownloads.net
 catalogsound.top
 catalogsumut.com
-catalogueincorporate.top
-catalogwise.top
-catalyst-pro.lat
-catalystboostfunding.com
-catalystexperience.com
-catalystflood.com
-catalystfluxd.info
-catalystort.com
-catapeebisk.ddns.net
-catapultlearning.zapto.org
-catarapataradwe.net
-catash.ddns.net
-catastrophehaven.top
-catastropheolive.top
-catastrophicelectorate.top
-catastrophicescalation.top
-catat.site
-catatoster.com
-cataveso.xyz
-catay3.s3.eu-north-1.amazonaws.com
-catayakkabiturkiye.com
-catbead.top
-catbot.top
-catch121.xyz
-catchall1.tralalarkefe.com
-catchansee.com
-catchavenge.top
-catchddkxozvp.shop
-catcher.requestcatcher.com
-catchevade.top
-catchingthewindoutdoors.org
-catchlucksurvey.top
-catchnewsfirst.com
-catchpanoramic.top
-catchtraumatic.top
-catchuprelayvalid.hopto.org
-catddos.pirate
-catdeduct.top
