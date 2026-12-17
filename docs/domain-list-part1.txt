@@ -58734,6 +58734,8 @@ avsarotomobil.online
 avsbaerd.giize.com
 avsbayi.com
 avsbayisi.com
+avsbireyselkirala.com
+avsbireyselkiralama.com
 avscar.kiralamaonlinee.com.tr
 avscar.onlinebireysel.com.tr
 avscarfilo.net
@@ -58811,7 +58813,9 @@ avsgrouprentfilo.com
 avsgrouprentgo.online
 avsguncel.com
 avsguncelkirala.com
+avshemenkiralama.com
 avshepyaninda.com
+avshizlikirala.com
 avsiad.com
 avsilecomtr.com
 avsistemler-webtr.com
@@ -99994,7 +99998,3 @@ carrfeourfirsat.shop
 carrfeourfirsatlari.shop
 carrfiurrr.online
 carrfor-sa.com.tr
-carrfor-sa.info.tr
-carrfors-ekstra.cfd
-carrfors-ekstra.online
-carrfors-online.cfd
