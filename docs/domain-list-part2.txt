@@ -1,3 +1,9 @@
+carrefoursa-sepet.vercel.app
+carrefoursa-sepette.vercel.app
+carrefoursa-termos.vercel.app
+carrefoursa-tr.com
+carrefoursa-tr.vercel.app
+carrefoursa-turkiye.com
 carrefoursa.cfd
 carrefoursa.cloud
 carrefoursa.ct.ws
@@ -29478,6 +29484,7 @@ devletbasvuru-kanalimiiz.com
 devletbasvuru-kanaliniz.com
 devletbasvuru.org
 devletbasvuruformugiris.com
+devletbasvurukapisigovtr.cfd
 devletbasvurukapisigovtr.sbs
 devletbilgikapisi.blog
 devletbizim-destekleri.com
@@ -52541,6 +52548,9 @@ eidaleronlineformudoldur.com
 eidaribilgi.org
 eidaridava.org
 eidaridosya.org
+eidarikamu.org
+eidarikurum.org
+eidarimaliye.org
 eidarisorgu.org
 eidekk.com
 eidets.com
@@ -54716,6 +54726,7 @@ emakverg.blogspot.com
 emaleblunder.top
 emaliasliye.com
 emalibirim.org
+emalicezasorgu.com
 emalidosya.com
 emalidosyasorgu.com
 emalievrak.com
@@ -72215,6 +72226,7 @@ firsatguncelnoktan.shop
 firsatgunleri-bna.com
 firsatgunleri-bna.online
 firsatgunleri.net
+firsatgunleri.web.tr
 firsatgunleri101.shop
 firsatgunleriindiri.online
 firsatgunlerikapida.com
@@ -94333,6 +94345,7 @@ grsislmlrikzndakbnk1.online
 grskmpnyduyurular.cloud
 grsldnm1.dnmdesashdas.click
 grslerbnlogintronline.com
+grsleronlna.duckdns.org
 grslritrdvvtl-onlinebasvur.com
 grslrnbsvrldgekrn50.com
 grsmgirisbllmenuonlineislem.net
@@ -99985,16 +99998,3 @@ haberler1542334.shop
 haberler154313.sbs
 haberler1564568.sbs
 haberler16.online
-haberler16.website
-haberler163234.shop
-haberler1642432.shop
-haberler16572.sbs
-haberler16575228.sbs
-haberler1662151.sbs
-haberler16677858.sbs
-haberler167523.sbs
-haberler17427.sbs
-haberler17562.shop
-haberler17723.sbs
-haberler18932.sbs
-haberler2022.com
