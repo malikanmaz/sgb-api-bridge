@@ -27753,6 +27753,7 @@ a1o1indir.duckdns.org
 a1o1indirim.blogspot.com
 a1o1indirim.com.tr
 a1o1indirim.online
+a1o1indirim.vercel.app
 a1o1indirimburada.shop
 a1o1indirimburalardadir.click
 a1o1indirimkapinda.com
@@ -58805,6 +58806,8 @@ avsarotomobil.online
 avsbaerd.giize.com
 avsbayi.com
 avsbayisi.com
+avsbireyselarac.com
+avsbireyselfilo.com
 avsbireyselkirala.com
 avsbireyselkiralama.com
 avscar.kiralamaonlinee.com.tr
@@ -58950,8 +58953,10 @@ avsotokiralama.online
 avsotokiralik.com
 avsotokoc.net
 avsotokockiralama.com
+avsotomobil.net
 avsotomobilkirala.com
 avsotomobilkiralama.com
+avsotomobiltr.com
 avsotomotivkirala.com
 avsotomotivturkiye.com
 avsotorentacar.com
@@ -79165,6 +79170,7 @@ birakportali.net
 biralanabirharikaekmekveriyorum.space
 biramodi-folepara.lol
 birancecccekilis.online
+birances.shop
 birandasepetteurunler.com.tr
 birandasepetteurunler.online
 birantpolat.com
@@ -99992,9 +99998,3 @@ carrefourmarketng.cfd
 carrefourmayisflrsatlari.duckdns.org
 carrefourmisr.com
 carrefourmmobilmarket.cfd
-carrefourmobilgiris.cfd
-carrefours.b-cdn.net
-carrefoursa-alisveris.ct.ws
-carrefoursa-com.duckdns.org
-carrefoursa-com.store
-carrefoursa-es.online
