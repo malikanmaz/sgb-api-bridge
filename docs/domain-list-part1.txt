@@ -35528,6 +35528,7 @@ afs0f3tqy.duckdns.org
 afsaces.accesscam.org
 afsadayhirre.site
 afsasdfa33.xyz
+afsasgasgas.net
 afschaffer.com
 afsenvakfi.org
 afservakfi.net
@@ -65413,6 +65414,7 @@ basvuru-sorgula.ml
 basvuru-sorgulasonuc.com
 basvuru-sosyal-proje.com
 basvuru-sosyaldestek.com
+basvuru-ssonuc.servehttp.com
 basvuru-subat-giris.ip-ddns.com
 basvuru-talep.sbs
 basvuru-talepadresi.com
@@ -73275,6 +73277,7 @@ bilgilendirme-trxx.xyz
 bilgilendirmeamaclikurulansitemizdir.eth3.me
 bilgilendirmearayuzu.abrdns.com
 bilgilendirmebasvurus12343123.com
+bilgilendirmebasvurus12352334.sbs
 bilgilendirmebasvurus3124234.sbs
 bilgilendirmebasvurus323423.com
 bilgilendirmehizmetdijitalvakif.com
@@ -99995,6 +99998,3 @@ carrefoursa-kampanya.com
 carrefoursa-kis-indirimleri.onrender.com
 carrefoursa-kis-indirimleri.vercel.app
 carrefoursa-mobile.com
-carrefoursa-online-firsatlar.vercel.app
-carrefoursa-online-ozel.vercel.app
-carrefoursa-online.vercel.app

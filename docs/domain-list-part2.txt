@@ -1,3 +1,6 @@
+carrefoursa-online-firsatlar.vercel.app
+carrefoursa-online-ozel.vercel.app
+carrefoursa-online.vercel.app
 carrefoursa-sepet.vercel.app
 carrefoursa-sepette.vercel.app
 carrefoursa-termos.vercel.app
@@ -99995,6 +99998,3 @@ haberler15132.sbs
 haberler15341231.sbs
 haberler154232.sbs
 haberler1542334.shop
-haberler154313.sbs
-haberler1564568.sbs
-haberler16.online
