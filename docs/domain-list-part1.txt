@@ -2051,6 +2051,8 @@
 101-aldinaldin.online-internet-alisverisi.com.tr
 101-aldinaldinn.online-internet-alisverisi.com.tr
 101-alisveris-extra-cebinde-tr.sepetindevar.online
+101-alisveris-online-sadece-bugune-ozel-mobilde-tr.bilge343.site
+101-alisveris-online-siparis-tr.alisveristrendly.store
 101-alisveris.name.tr
 101-altusgunleri.com.tr
 101-altuskampanyasi.com
@@ -2531,6 +2533,7 @@
 101-online-bugune-ozel-indirimli-sepet-alisverisi-mobilde-tr.extrasepet.online
 101-online-extra-siparis.mobilservisde.online
 101-online-mobil-kampanya-tr.mooo.com
+101-online-mobil-ozel-extra-tr.alisverisdemobilde.store
 101-online-mobil-sepet-extra-alisveris-tr.strangled.net
 101-online-mobile-ozel.online-sepet-tr.com
 101-online-ozel.ooguy.com
@@ -13570,6 +13573,7 @@
 38-0000-101l1.duckdns.org
 38080.xc.cangpie.com
 380808fz.duckdns.org
+3812717721721721731121.webredirect.org
 381365462354821010.duckdns.org
 381365462354821020.duckdns.org
 381365462354821050.duckdns.org
@@ -27665,6 +27669,7 @@ a1o1desizdekazaninbizde.duckdns.org
 a1o1desonlndirmlerikacirma.blogspot.com
 a1o1destanleydefirsatlar.duckdns.org
 a1o1devamet.click
+a1o1dunyasi.vercel.app
 a1o1dysonla.com
 a1o1e.com
 a1o1e.net
@@ -42684,6 +42689,8 @@ aktuelcebimde.cfd
 aktuelcebinde.com
 aktuelcebindecom.com
 aktuelcep.cfd
+aktuelceple.net.tr
+aktuelceple.org.tr
 aktueldea1o1.com
 aktueldeki-yeni-malzemeler.com.tr
 aktueldesongunlerikacirma.com.tr
@@ -45305,6 +45312,7 @@ alisveris-market.online
 alisveris-marketi.online
 alisveris-marketplace.online
 alisveris-merkezi.com
+alisveris-mobil-extra-tr.mobilalisveristr.top
 alisveris-mobil-indirim-sepeti-tr.mobilburada.shop
 alisveris-mobil-sepet-online-siparis.onlinesepet.store
 alisveris-mobil-sepet-tr.cebimde.store
@@ -45727,6 +45735,7 @@ alivelibir.site
 alivelikrdokuselli4950.online
 alivenow.tv
 aliveri234s-promo.click
+aliveris-sadece-mobile-ozel-tr.alisverisdeyiz.store
 aliverisguvende-get.com
 aliverispromo54.xyz
 alivesensational.top
@@ -49400,6 +49409,9 @@ anothonesevenfivesecsned.ddns.net
 anouardzk.ddns.net
 anoukdelecluse.nl
 anoy.zapto.org
+anpagros.com
+anpagross.it.com
+anpayilbasi.com
 anpmnmxo.biz
 anpost.com-pay.online
 anpost.id-39732.info
@@ -52807,6 +52819,7 @@ aralik-iinkkolay.com
 aralik-kampanyalari-basladi.shop
 aralik-kampanyalari-yine-basladi.shop
 aralik-lndirimleri-buradan.duckdns.org
+aralik-lndirimleriburadannn.duckdns.org
 aralik-lndrimleri.com
 aralik-senesonu-sonfirsat.shop
 aralik-son-firsatiniz.com
@@ -93674,6 +93687,7 @@ bugune-ozel-market-firsatlari-var-tr.online
 bugune-ozel-market-indirimleri-tr.online
 bugune-ozel-mobil-alisveris-tr.mobilim.store
 bugune-ozel-mobil-sepet-tr.sepetimmobil.store
+bugune-ozel-online-tr.alisverisshop.store
 bugune-ozel-sepette-indirim-var-tr.online
 bugune-ozel-urunler-mobilde-tr.online
 bugunegecerlikampanyafirsatlaribance.tech
@@ -94577,6 +94591,7 @@ burada-yuz-gulduren-urunlerde-son-anlar-burada.com
 burada101.firsatlar-sahane.xyz
 burada101burada.com
 buradaaxes.click
+buradabasla.com.tr
 buradabasla.info.tr
 buradaboyle.club
 buradaboyle.online
@@ -99983,18 +99998,3 @@ carrefour-argentina.com
 carrefour-market.online
 carrefour-saa-com.duckdns.org
 carrefour-subatlar.sbs
-carrefour2025araliksonuindirim.duckdns.org
-carrefourdan.online
-carrefoureban.ddns.net
-carrefouresa.cfd
-carrefouresawetr.space
-carrefourindirim-firsatlarim.online
-carrefourindirim.duckdns.org
-carrefourlugnler.shop
-carrefourmarketleriekim.cfd
-carrefourmarketleriekimayi.cfd
-carrefourmarketleriekimkam.cfd
-carrefourmarketng.cfd
-carrefourmayisflrsatlari.duckdns.org
-carrefourmisr.com
-carrefourmmobilmarket.cfd
