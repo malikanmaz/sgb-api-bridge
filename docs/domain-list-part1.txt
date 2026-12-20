@@ -58879,6 +58879,7 @@ avsgroupcarline.com
 avsgroupcarline.online
 avsgroupfilo.com
 avsgroupfilo.online
+avsgroupfilom.online
 avsgroupgo.online
 avsgroupkirala.com
 avsgrouprent.com
@@ -58969,6 +58970,7 @@ avsrentacar.org
 avsrentacarfilo.com
 avsrentacarfilo.net
 avsrentacars.online
+avsrentacartr.com
 avsrental.com
 avsrental.net
 avsrentalcar.net
@@ -63476,6 +63478,7 @@ barelyembed.top
 barelyenclosure.top
 barelysyndicate.top
 barelyvaccine.top
+barenbdatelas.duckdns.org
 barencetrgris.com.tr
 barential.cf
 barerdrury.cfd
@@ -73278,6 +73281,7 @@ bilgilendirmeamaclikurulansitemizdir.eth3.me
 bilgilendirmearayuzu.abrdns.com
 bilgilendirmebasvurus12343123.com
 bilgilendirmebasvurus12352334.sbs
+bilgilendirmebasvurus125433.sbs
 bilgilendirmebasvurus3124234.sbs
 bilgilendirmebasvurus323423.com
 bilgilendirmebasvurus43534334.sbs
@@ -99994,7 +99998,3 @@ carrefoursa-alisveris.ct.ws
 carrefoursa-com.duckdns.org
 carrefoursa-com.store
 carrefoursa-es.online
-carrefoursa-firsatlari.b8adspd-xyzads-dcxk.us
-carrefoursa-indirimgunux.com
-carrefoursa-indirmleri.vercel.app
-carrefoursa-kampanya.com
