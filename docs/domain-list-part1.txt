@@ -9957,6 +9957,7 @@
 22213212254122455122455224594.xyz
 22213212254122455122455224595.xyz
 22213212254122455122455224596.xyz
+22213212254122455122455224597.xyz
 222135434.cloud
 222152145212511.duckdns.org
 2221545225622.duckdns.org
@@ -40560,6 +40561,7 @@ akbnk.hemenbasvurum.com
 akbnk.online
 akbnk.onlnebasvrumrkezi.com.tr
 akbnk.sifirfaizfirsatlari.com.tr
+akbnk.win
 akbnka-drekct.com
 akbnka.duckdns.org
 akbnka.online
@@ -42495,6 +42497,7 @@ aktuel-sepet.org.tr
 aktuel-sok.com.tr
 aktuel-sok.info.tr
 aktuel-urunler-aldin-aldinonline.com
+aktuel-urunler-burada-tr.ccwu.cc
 aktuel-urunleri.sa.com
 aktuel-urunummsokta.com
 aktuel-urununde-aldin-aldin-kampanyasi.site
@@ -54047,6 +54050,7 @@ artab.click
 artafana.click
 artafba.com
 artandamber.com
+artanticaret.com
 artardamhr-s.cfd
 artascoin.ddns.net
 artascoin.duckdns.org
@@ -99994,7 +99998,3 @@ carrefoueursacom.cfd
 carrefoueursacomtr.cfd
 carrefouoersa.com
 carrefouqwgtqw.fwh.is
-carrefour-arg.online
-carrefour-argentina.com
-carrefour-market.online
-carrefour-saa-com.duckdns.org
