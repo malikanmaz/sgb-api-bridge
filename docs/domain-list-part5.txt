@@ -1,3 +1,6 @@
+subesizvakifbankcekilis.co.vu
+subesizvakifbankcekilisleri.co.vu
+subesizvakifbankceptemobilim.co.vu
 subesizvakifbankceptemobilvakifbankasi.co.vu
 subesizvakifbankceptemobilvakifim.co.vu
 subesizvakifbankceptesubesizbankacilik.co.vu
@@ -15077,6 +15080,7 @@ togg.lat
 togg.life
 togg.live
 togg.lol
+togg.netlify.app
 togg.onsatisbasvur.com
 togg.pro
 togg.satisonbasvuru.com
