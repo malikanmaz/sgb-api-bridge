@@ -2675,6 +2675,7 @@
 10101010111.cloud
 10101010111.viewdns.net
 1010101011101011011.webredirect.org
+101010111010101101.webredirect.org
 101010119111333.cloud
 101010190101011019tr.cloud
 10101019991.cloud
@@ -2682,6 +2683,7 @@
 1010102200.cloud
 101010233123.duckdns.org
 101010922-12-2.cloud
+101011110101.myddns.me
 101011aktuelim.com
 1010140ileheemen.webredirect.org
 1010192922123.cloud
@@ -34792,6 +34794,7 @@ ads.teleryanhart.com
 ads.wcond.site
 ads33188.site
 adsaara.sbs
+adsadasdasd.xyz
 adsadburadanhemenalve.digital
 adsadburadanhemenalvesa.digital
 adsaddasddasdasds.sbs
@@ -58492,6 +58495,7 @@ avisaraclar.site
 avisaraclar724.online
 avisaraclari724.online
 avisaraclistesi.site
+avisaracmerkezi.com
 avisauto.com.tr
 avisbayramfirsatlar.com
 avisbayramfirsatlari.com
@@ -58717,6 +58721,7 @@ avisotokoc.com
 avisotokoc.net
 avisotokocfilo.com
 avisotokoconline.com
+avisotokocresmi.com
 avisotokocrezervasyon.com
 avisotokocturkey.com
 avisotokocturkiye.com
@@ -63116,6 +63121,7 @@ bananapicamisoyleyemezmanitam.blogspot.com
 bananasquad.ru
 bananeelaaa.app
 bananesananesdadsa.site
+bananlapq-nqhsqlakw.icu
 banaonaylazimm.ga
 banaozel--sahibinden.com
 banaozel-alisveris.com
@@ -99992,9 +99998,3 @@ carfrmarketinegeldi.cfd
 carfrnbzeyaptklari.com
 carfrrsdnbitmedenalblrsnz.com
 carfrsa.shop
-carfrsaonlmr.cfd
-carfrsayilbasisenligi.cfd
-carfrsayilbasisenliigi.cfd
-carfrsdnalonlineshp.cfd
-carfrsdnbayrmbitisi.com
-carfrsdnbugngeldler.com
