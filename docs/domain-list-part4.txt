@@ -1,3 +1,8 @@
+mr-xj.zapto.org
+mr.20.ddns.net
+mr1928.ddns.net
+mr1hema1.hopto.org
+mr1robot11.ddns.net
 mr2eulki.duckdns.org
 mr5str2ws2d.com
 mr5xgtqpg672inula0sty0e.ddns.net
@@ -47143,6 +47148,7 @@ pttavm.ilan-satin-al.com.tr
 pttavm.ilan-satisi-hizli.com.tr
 pttavm.ilan-sepetimde.com
 pttavm.ilan-sepetlerimiz-buradan.com
+pttavm.ilan-webde.com
 pttavm.ilanda-sepetim-1097.com
 pttavm.ilanda-siparislerim.com
 pttavm.ilanhizmetlerim.com.tr
@@ -99992,9 +99998,3 @@ subesizbankaislemler.ga
 subesizbankaislemler.ml
 subesizbankaislemler.tk
 subesizbankaislemleriniz.cf
-subesizbankaislemleriniz.ga
-subesizbankaniz-vakifbank.com
-subesizbankasadecevakifbanka.tk
-subesizbankvakifbank.com
-subesizbasvur.xyz
-subesizbasvuru.com

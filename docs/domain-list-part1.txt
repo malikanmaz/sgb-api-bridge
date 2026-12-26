@@ -59109,6 +59109,7 @@ avsistemler-webtr.com
 avskampanya.acente1.com.tr
 avskapida.com.tr
 avskapinda.com.tr
+avskeygo.com
 avskirala.com
 avskirala.com.tr
 avskirala.net
@@ -78290,6 +78291,7 @@ binance-ayin-etkinligi.net
 binance-ayin-etkinlikleri.net
 binance-bank.com
 binance-binance.com
+binance-binance.com.ph
 binance-bnb.net
 binance-bonus-code.com
 binance-bonus.website
@@ -99996,5 +99998,3 @@ carfurlsma.biz
 carfursa-com.fixip.org
 carfursa-market.site
 carfursa-online.site
-carfursa.mooo.com
-carfursa.site
