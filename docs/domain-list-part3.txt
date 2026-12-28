@@ -1,3 +1,5 @@
+h6s.pro
+h6tmp9cd.duckdns.org
 h6ttr.duckdns.org
 h6tx6qirr.duckdns.org
 h6uikjc.duckdns.org
@@ -99996,5 +99998,3 @@ mozambik.xyz
 mozambiq.xyz
 mozaya46415.zapto.org
 mozilaupgrade.com
-mozilla--org---com.webflow.io
-mozilla.ws
