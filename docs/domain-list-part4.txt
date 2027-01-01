@@ -68385,6 +68385,7 @@ sahibinden-get.mobilservis-92.sbs
 sahibinden-get.mobilservis-93.sbs
 sahibinden-get.mobilservis-94.sbs
 sahibinden-get.mobilservisi-15.sbs
+sahibinden-get.mobilservisi-61.sbs
 sahibinden-get.mobilservisim.com
 sahibinden-get.mobilservisin-10.sbs
 sahibinden-get.mobilservisin-25.sbs
@@ -99997,4 +99998,3 @@ subatsurprizleribasladi.com.ph
 subatta-burada.sbs
 subatta-kampanya-a101de.shop
 subattadadahamutluyuz.com
-subattadeniz-kampanya-basvuru.com
